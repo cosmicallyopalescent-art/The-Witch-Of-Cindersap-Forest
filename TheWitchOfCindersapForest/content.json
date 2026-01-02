@@ -1,0 +1,220 @@
+{
+  "Format": "2.0.0",
+  "Changes": [
+    {
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "Entries": {
+        "Thistle":  {
+          "DisplayName": "Thistle",
+          "Gender": "Female",
+          "Age": "Adult",
+          "Manners": "Neutral",
+          "SocialAnxiety": "Neutral",
+          "Optimism": "Neutral",
+          "HomeRegion": "Forest",
+          "IsRoommate": false
+        },
+        "Sparks": {
+          "DisplayName":  "Sparks",
+          "Gender": "Undefined",
+          "Age": "Child",
+          "Manners":  "Neutral",
+          "SocialAnxiety": "Shy",
+          "Optimism":  "Neutral",
+          "HomeRegion": "Forest",
+          "IsRoommate": false
+        }
+      }
+    },
+    {
+      "Action":  "EditData",
+      "Target": "Data/NPCDispositions",
+      "Entries": {
+        "Thistle": "adult/neutral/neutral/neutral/female/datable/null/Forest/fall 26//Forest 55 32/Thistle",
+        "Sparks": "child/neutral/shy/neutral/undefined/non-datable/null/Forest/summer 10//Forest 56 32/Sparks"
+      }
+    },
+    {
+      "Action":  "EditData",
+      "Target": "Data/NPCGiftTastes",
+      "Entries":  {
+        "Thistle":  "This...  this reminds me of peace. Thank you, child./cosmicopal_HeartFruit 422 208/This is useful for my healing brews.  Much appreciated. /-28 -81/I have no use for this...  modern clutter. /-19 -2/-7/Get that away from me!  It smells like *them*. The beasts!/167 168 346 766 767 768 769 684/An offering?  I suppose I can accept it. / ",
+        "Sparks": "*Glowing happily* Wrrr!  (Sparks hugs the item tightly! )/cosmicopal_HeartNut 72 578/*Happy beep* (Sparks spins around!)/-2 -80/Bzzt...  (Sparks drifts away slightly.)/-74/FZZT!  (Sparks looks scared and flickers out for a second! )/685 142/Hmm...  (Sparks pokes it curiously.)/ "
+      }
+    },
+    {
+      "Action": "Load",
+      "Target": "Characters/Thistle",
+      "FromFile": "assets/sprites_{{Season}}. png"
+    },
+    {
+      "Action": "Load",
+      "Target": "Portraits/Thistle",
+      "FromFile": "assets/portraits_{{Season}}.png"
+    },
+    {
+      "Action":  "Load",
+      "Target":  "Characters/Sparks",
+      "FromFile": "assets/sprites_sparks.png"
+    },
+    {
+      "Action": "Load",
+      "Target": "Portraits/Sparks",
+      "FromFile": "assets/portraits_sparks.png"
+    },
+    {
+      "Action":  "Load",
+      "Target":  "cosmicopal. TheWitchOfCindersapForest/ThistleTentTexture",
+      "FromFile":  "assets/tent_{{Season}}.png"
+    },
+    {
+      "Action":  "Load",
+      "Target":  "cosmicopal.TheWitchOfCindersapForest/HeartFruitTexture",
+      "FromFile": "assets/heart_fruit. png"
+    },
+    {
+      "Action": "Load",
+      "Target": "cosmicopal.TheWitchOfCindersapForest/HeartNutTexture",
+      "FromFile": "assets/heart_nut.png"
+    },
+    {
+      "Action":  "Load",
+      "Target":  "cosmicopal.TheWitchOfCindersapForest/HeartSaplingTexture",
+      "FromFile": "assets/heart_sapling.png"
+    },
+    {
+      "Action": "Load",
+      "Target": "cosmicopal.TheWitchOfCindersapForest/HeartTreeTexture",
+      "FromFile": "assets/heart_willow_tree.png"
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "Entries": {
+        "cosmicopal_HeartFruit": {
+          "Name": "Heart Willow Fruit",
+          "DisplayName": "Heart Willow Fruit",
+          "Description": "A glowing fruit that pulses with a gentle warmth.",
+          "Type": "Basic",
+          "Category": -79,
+          "Price": 150,
+          "Texture": "cosmicopal.TheWitchOfCindersapForest/HeartFruitTexture",
+          "SpriteIndex": 0,
+          "Edibility": 30
+        },
+        "cosmicopal_HeartNut": {
+          "Name": "Heart Willow Nut",
+          "DisplayName": "Heart Willow Nut",
+          "Description": "A hard shell containing a magical seed.",
+          "Type": "Basic",
+          "Category": -81,
+          "Price": 80,
+          "Texture": "cosmicopal.TheWitchOfCindersapForest/HeartNutTexture",
+          "SpriteIndex": 0,
+          "Edibility":  10
+        },
+        "cosmicopal_HeartSapling": {
+          "Name":  "Heart Willow Sapling",
+          "DisplayName": "Heart Willow Sapling",
+          "Description": "Takes 28 days to grow into a Heart Willow Tree.  Bears fruit and nuts in Fall.",
+          "Type": "Basic",
+          "Category": -74,
+          "Price": 600,
+          "Texture": "cosmicopal.TheWitchOfCindersapForest/HeartSaplingTexture",
+          "SpriteIndex":  0
+        }
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/FruitTrees",
+      "Entries": {
+        "cosmicopal_HeartSapling": {
+          "DisplayName": "Heart Willow Tree",
+          "Seasons": ["fall"],
+          "Fruit": [
+            {
+              "Id": "cosmicopal_HeartFruit",
+              "ItemId": "cosmicopal_HeartFruit",
+              "Count": 1,
+              "Chance": 0.5
+            },
+            {
+              "Id":  "cosmicopal_HeartNut",
+              "ItemId":  "cosmicopal_HeartNut",
+              "Count": 1,
+              "Chance":  0.5
+            }
+          ],
+          "Texture": "cosmicopal.TheWitchOfCindersapForest/HeartTreeTexture",
+          "TextureSpriteRow": 0
+        }
+      }
+    },
+    {
+      "Action":  "EditMap",
+      "Target": "Maps/Forest",
+      "FromFile": "assets/thistle_tent.tmx",
+      "ToArea": {
+        "X": 51,
+        "Y": 29,
+        "Width": 4,
+        "Height": 4
+      },
+      "PatchMode": "Overlay"
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Thistle",
+      "Entries": {
+        "Introduction": "Do not sneak up on me! Oh...  you are just a farmer. #$b#Forgive me.  I am Thistle.  I came to this forest because the trees are thick enough to hide...  old scars. Sparks is my watcher.",
+        "Mon":  "I lived in a town once, far across the Gem Sea. It is gone now. The war machines took it.",
+        "Tue": "My Heart Willow is a memory of home. It was the only sapling I could save before the fires started.",
+        "Wed": "Sparks is agitated today. He remembers the loud noises of the front lines.  Sudden movements frighten him.",
+        "Thu":  "I saw your Adventurer's Guild.  You hunt the monsters?  Good. Show them no mercy.  They showed my people none.",
+        "Fri": "Do not bring me trophies from the mines. I have seen enough monster parts to last a lifetime.",
+        "Sat": "The Wizard Rasmodius protects this valley. That is why I stay. I feel...  safe under his shield.",
+        "Sun": "I ran for a long time, farmer. It is strange to stand still.",
+        "Rain": "The rain washes away the scent of ash. It is a good day."
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Sparks",
+      "Entries": {
+        "Introduction": "Wrr?  (A small wisp floats up to you and bumps against your nose gently.)",
+        "Mon": "Bzz!  (Sparks spins in a circle. )",
+        "Tue": "Wooo...  (Sparks glows a soft blue color. )",
+        "Wed": "Fzzzt! (Sparks tries to hide behind Thistle. )",
+        "Thu": "Hrrrn?  (Sparks looks at your sword warily.)",
+        "Fri": "Beep!  (Sparks bobs up and down happily.)",
+        "Sat": "Wrrr...  (Sparks looks tired and flickers dimly.)",
+        "Sun": "Zzzzt.  (Sparks seems to be napping mid-air.)",
+        "Rain": "FZZT! (Sparks is hiding under a leaf to stay dry! )"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target":  "Characters/Schedules/Thistle",
+      "Entries": {
+        "spring": "610 Forest 55 32 2/1300 Forest 48 28 2/2000 Forest 55 32 2",
+        "summer": "610 Forest 55 32 2/1300 Forest 48 28 2/2000 Forest 55 32 2",
+        "fall": "610 Forest 55 32 2/1300 Forest 48 28 2/2000 Forest 55 32 2",
+        "winter": "610 Forest 55 32 2/1300 Forest 48 28 2/2000 Forest 55 32 2",
+        "rain": "610 Forest 55 32 2/1300 Forest 55 32 2"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Schedules/Sparks",
+      "Entries":  {
+        "spring": "610 Forest 56 32 2/1300 Forest 49 28 2/2000 Forest 56 32 2",
+        "summer": "610 Forest 56 32 2/1300 Forest 49 28 2/2000 Forest 56 32 2",
+        "fall": "610 Forest 56 32 2/1300 Forest 49 28 2/2000 Forest 56 32 2",
+        "winter": "610 Forest 56 32 2/1300 Forest 49 28 2/2000 Forest 56 32 2",
+        "rain": "610 Forest 56 32 2/1300 Forest 56 32 2"
+      }
+    }
+  ]
+}

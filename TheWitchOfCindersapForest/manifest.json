@@ -1,0 +1,11 @@
+{
+  "Name": "The Witch of Cindersap Forest",
+  "Author": "cosmicopal",
+  "Version": "1.0.0",
+  "Description": "Adds Thistle the Witch, Sparks the Wisp, and the Heart Willow tree.",
+  "UniqueID": "cosmicopal.TheWitchOfCindersapForest",
+  "UpdateKeys": [],
+  "ContentPackFor": {
+    "UniqueID": "Pathoschild.ContentPatcher"
+  }
+}
